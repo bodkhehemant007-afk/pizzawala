@@ -8,12 +8,34 @@ export interface BusinessAddress {
   googleMapsUrl: string;
 }
 
+export interface LogoCropConfig {
+  /** Intrinsic image width as percentage of the cropped frame width. */
+  widthPercent: string;
+  /** X/Y center offset in CSS translate percentages so the visible mark sits dead-center. */
+  offsetXPercent: string;
+  offsetYPercent: string;
+  /** CSS aspect ratio for the visible cropped frame (e.g. "780 / 372"). */
+  frameAspectRatio: string;
+  /** Optional rounded frame style (e.g. circular badge crop). */
+  rounded?: 'none' | 'full';
+}
+
 export interface BusinessLogoConfig {
-  /** Set to true after uploading your logo file into the `public/` folder (e.g. `public/logo.png`). */
   enabled: boolean;
   /** Path relative to the `public/` folder. */
   src: string;
   alt: string;
+  /** Optional non-destructive CSS crop to trim uneven transparent margins. */
+  crop?: LogoCropConfig;
+}
+
+export interface SisterBrand {
+  id: string;
+  name: string;
+  category: string;
+  description: string;
+  logo: BusinessLogoConfig;
+  surfaceClass: string;
 }
 
 export interface BusinessRating {
@@ -36,11 +58,13 @@ export interface NavItem {
 
 export interface BusinessConfig {
   brandName: string;
+  flagshipBrandName: string;
   tagline: string;
   description: string;
   category: string;
   priceRange: string;
   logo: BusinessLogoConfig;
+  sisterBrands: SisterBrand[];
   legal: {
     /** Exact legal entity name matching your GST / Udyam / Incorporation certificate. */
     entityName: string;

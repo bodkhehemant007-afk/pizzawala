@@ -4,12 +4,19 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
 
-  /* Bistro by Pizzawala brand palette */
-  --color-brand-crimson: #9e2a2b;
-  --color-brand-crimson-dark: #7d1f20;
-  --color-brand-gold: #c58b2a;
-  --color-brand-cream: #faf8f5;
-  --color-brand-charcoal: #1f1f1f;
+  /* Pizzawala wood-fired palette (sampled from public/pizzawala.png) */
+  --color-brand-espresso: #181412;
+  --color-brand-espresso-soft: #241d1a;
+  --color-brand-brick: #9e4731;
+  --color-brand-brick-dark: #7e3523;
+  --color-brand-flame: #f1ae43;
+  --color-brand-cream: #faf7f2;
+
+  /* Aliases kept for consistency across pages */
+  --color-brand-crimson: #9e4731;
+  --color-brand-crimson-dark: #7e3523;
+  --color-brand-gold: #f1ae43;
+  --color-brand-charcoal: #181412;
 }
 
 @layer base {

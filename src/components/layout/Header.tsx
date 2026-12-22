@@ -10,13 +10,18 @@ export function Header() {
 
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
     `text-sm font-medium transition-colors ${
-      isActive ? 'text-brand-crimson' : 'text-neutral-600 hover:text-neutral-900'
+      isActive ? 'text-brand-flame' : 'text-neutral-300 hover:text-white'
     }`;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-neutral-100 bg-white/95 backdrop-blur-sm">
-      <Container className="flex h-16 items-center justify-between">
-        <Link to="/" className="focus:outline-none" onClick={() => setMobileMenuOpen(false)}>
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-brand-espresso/95 backdrop-blur-sm">
+      <Container className="flex h-16 items-center justify-between sm:h-[72px]">
+        <Link
+          to="/"
+          className="flex items-center focus:outline-none"
+          aria-label="Pizzawala Home"
+          onClick={() => setMobileMenuOpen(false)}
+        >
           <BrandLogo size="sm" />
         </Link>
 
@@ -27,7 +32,7 @@ export function Header() {
               {item.label}
             </NavLink>
           ))}
-          <span className="h-4 w-px bg-neutral-200" aria-hidden="true" />
+          <span className="h-4 w-px bg-white/15" aria-hidden="true" />
           {legalNavItems.map((item) => (
             <NavLink key={item.to} to={item.to} className={navLinkClass}>
               {item.label === 'Privacy Policy' ? 'Privacy' : 'Terms'}
@@ -39,7 +44,7 @@ export function Header() {
         <button
           type="button"
           onClick={() => setMobileMenuOpen((prev) => !prev)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-neutral-700 hover:bg-neutral-100 md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-neutral-200 hover:bg-white/10 md:hidden"
           aria-expanded={mobileMenuOpen}
           aria-label="Toggle navigation menu"
         >
@@ -51,7 +56,7 @@ export function Header() {
       {mobileMenuOpen && (
         <nav
           aria-label="Mobile"
-          className="border-t border-neutral-100 bg-white px-5 py-4 md:hidden"
+          className="border-t border-white/10 bg-brand-espresso px-5 py-4 md:hidden"
         >
           <div className="flex flex-col gap-3">
             {[...mainNavItems, ...legalNavItems].map((item) => (

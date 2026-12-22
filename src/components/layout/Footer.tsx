@@ -1,20 +1,28 @@
 import { Link } from 'react-router-dom';
+import { BrandLogo } from '@/components/common/BrandLogo';
 import { Container } from '@/components/common/Container';
 import { businessConfig } from '@/config/business';
 import { legalNavItems, mainNavItems } from '@/config/navigation';
 import { formatFullAddress } from '@/utils/formatters';
 
 export function Footer() {
-  const { brandName, legal, contact, address } = businessConfig;
+  const { brandName, sisterBrands, legal, contact, address } = businessConfig;
+  const quotedNames = sisterBrands.map((b) => `"${b.name}"`);
+  const brandNamesList =
+    quotedNames.length > 1
+      ? `${quotedNames.slice(0, -1).join(', ')} & ${quotedNames[quotedNames.length - 1]}`
+      : quotedNames[0];
 
   return (
-    <footer className="bg-brand-charcoal text-neutral-300">
+    <footer className="bg-brand-espresso text-neutral-300">
       {/* Structured contact & navigation strip */}
       <Container className="py-10">
         <div className="grid gap-8 border-b border-white/10 pb-8 md:grid-cols-3">
           <div>
-            <p className="font-display text-lg font-semibold text-white">{brandName}</p>
-            <p className="mt-2 max-w-xs text-sm leading-relaxed text-neutral-400">
+            <Link to="/" aria-label={`${brandName} Home`} className="inline-block">
+              <BrandLogo size="md" />
+            </Link>
+            <p className="mt-3 max-w-xs text-sm leading-relaxed text-neutral-400">
               {businessConfig.description}
             </p>
           </div>
@@ -63,8 +71,8 @@ export function Footer() {
 
         {/* Official legal attribution bar (matches WhatsApp / Meta verification pattern) */}
         <p className="pt-6 text-center text-xs leading-relaxed text-neutral-200 sm:text-sm">
-          {legal.entityName} | {legal.copyrightYear} | &ldquo;{brandName}&rdquo; is a unit of
-          &ldquo;{legal.entityName}&rdquo;. | All Rights Reserved
+          {legal.entityName} | {legal.copyrightYear} | {brandNamesList} are units of &ldquo;
+          {legal.entityName}&rdquo;. | All Rights Reserved
         </p>
       </Container>
     </footer>

@@ -5,33 +5,42 @@ import { businessConfig } from '@/config/business';
 import { buildWhatsAppUrl } from '@/utils/formatters';
 
 export function BrandHero() {
-  const { brandName, description, category, priceRange, contact } = businessConfig;
+  const { brandName, flagshipBrandName, description, category, priceRange, contact, address } =
+    businessConfig;
   const whatsappUrl = buildWhatsAppUrl(
     contact.whatsappNumber,
-    `Hello ${brandName}, I would like to inquire about your menu and table availability.`,
+    `Hello ${brandName}, I would like to inquire about ${flagshipBrandName} and your hospitality brands.`,
   );
 
   return (
-    <section className="bg-white py-14 sm:py-20 lg:py-24">
-      <Container className="text-center">
+    <section className="relative overflow-hidden bg-brand-espresso py-16 text-white sm:py-22 lg:py-28">
+      {/* Subtle warm oven-ember glow echoing the flame in pizzawala.png */}
+      <div
+        className="pointer-events-none absolute left-1/2 top-1/3 h-72 w-[38rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-flame/15 blur-3xl"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-brand-flame/30 to-transparent"
+        aria-hidden="true"
+      />
+
+      <Container className="relative text-center">
         <BrandLogo size="lg" />
 
         <div className="mx-auto mt-8 max-w-2xl">
-          <h1 className="font-display text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl">
-            {brandName}
+          <h1 className="sr-only">
+            {brandName} — {businessConfig.tagline}
           </h1>
-          <p className="mt-3 text-base leading-relaxed text-neutral-600 sm:text-lg">
-            {description}
-          </p>
-          <p className="mt-2 text-sm font-medium text-neutral-500">
-            {category} · {priceRange} · {businessConfig.address.area}, {businessConfig.address.city}
+          <p className="text-base leading-relaxed text-neutral-300 sm:text-lg">{description}</p>
+          <p className="mt-2.5 text-sm font-medium text-brand-flame/90">
+            {category} · {priceRange} · {address.area}, {address.city}
           </p>
         </div>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
             href={contact.phoneHref}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-crimson px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-crimson-dark sm:w-auto"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brand-brick px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-brick-dark sm:w-auto"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />
             Call {contact.phoneDisplay}
@@ -40,9 +49,9 @@ export function BrandHero() {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-neutral-300 bg-white px-6 py-3 text-sm font-semibold text-neutral-900 transition-colors hover:border-neutral-400 hover:bg-neutral-50 sm:w-auto"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-white/35 hover:bg-white/10 sm:w-auto"
           >
-            <MessageCircle className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+            <MessageCircle className="h-4 w-4 text-emerald-400" aria-hidden="true" />
             Chat on WhatsApp
           </a>
         </div>

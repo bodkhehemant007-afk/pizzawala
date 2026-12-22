@@ -1,31 +1,84 @@
 import type { BusinessConfig } from '@/types/business';
 
 /**
- * Single source of truth for all Bistro by Pizzawala details.
+ * Single source of truth for Pizzawala & its family of brands.
  *
  * BEFORE SUBMITTING FOR WHATSAPP BUSINESS API / META VERIFICATION:
  * 1. Replace `legal.entityName` with your exact registered legal name (GST / Udyam / LLP / Pvt Ltd).
  * 2. Replace `contact.email` with an active email on your own verified domain.
  * 3. Update `hours.detail` with your exact opening time.
  * 4. Optionally fill in `legal.gstNumber` and `legal.fssaiNumber` (hidden when empty).
- * 5. Upload your logo to `public/logo.png` and set `logo.enabled` to `true`.
- * 6. Replace the platform URLs below with your exact Swiggy / Zomato / District / magicpin listing links.
+ * 5. Replace the platform URLs below with your exact Swiggy / Zomato / District / magicpin listing links.
  */
 export const businessConfig: BusinessConfig = {
-  brandName: 'Bistro by Pizzawala',
-  tagline: 'Wood-Fired Pizzas & Casual Bistro',
+  brandName: 'Pizzawala',
+  flagshipBrandName: 'Bistro by Pizzawala',
+  tagline: 'Wood Fired Pizza',
   description:
     'Casual bistro with a pleasant atmosphere serving wood-fired pizzas and diverse menu options.',
-  category: 'Bistro & Restaurant',
+  category: 'Wood-Fired Pizza & Hospitality',
   priceRange: '₹200–400 per person',
 
   logo: {
-    // Keep `false` while `public/` is empty so the site shows a clean brand mark with zero 404s.
-    // Once you add `public/logo.png`, flip this to `true`.
-    enabled: false,
-    src: '/logo.png',
-    alt: 'Bistro by Pizzawala Logo',
+    enabled: true,
+    src: '/pizzawala.png',
+    alt: 'Pizzawala Wood Fired Pizza Logo',
+    // Non-destructive crop for transparent padding inside 828x821 pizzawala.png (visible mark: ~756x348)
+    crop: {
+      widthPercent: '106.2%',
+      offsetXPercent: '-50%',
+      offsetYPercent: '-48.2%',
+      frameAspectRatio: '780 / 372',
+    },
   },
+
+  sisterBrands: [
+    {
+      id: 'bistro-by-pizzawala',
+      name: 'Bistro by Pizzawala',
+      category: 'Wood-Fired Bistro',
+      description:
+        'Casual bistro serving wood-fired pizzas, butter chicken pizza, pasta, and sizzlers.',
+      surfaceClass: 'bg-brand-cream',
+      logo: {
+        enabled: true,
+        src: '/bistro_transparent.png',
+        alt: 'Bistro by Pizzawala Logo',
+      },
+    },
+    {
+      id: 'cliff',
+      name: 'Cliff',
+      category: 'Hospitality & Dining',
+      description: 'Signature café and dining concept crafted for relaxed gatherings.',
+      surfaceClass: 'bg-white',
+      logo: {
+        enabled: true,
+        src: '/cliff_logo.png',
+        alt: 'Cliff Logo',
+        // Exact crop to the 580x580 orange circle centered inside 2480x1740 cliff_logo.png
+        crop: {
+          widthPercent: '427.6%',
+          offsetXPercent: '-49.9%',
+          offsetYPercent: '-49.5%',
+          frameAspectRatio: '1 / 1',
+          rounded: 'full',
+        },
+      },
+    },
+    {
+      id: 'ohh-kebabs',
+      name: 'OHH! Kebabs',
+      category: 'Kebabs & Grills',
+      description: 'Bold, flame-grilled kebabs and comforting spice-forward plates.',
+      surfaceClass: 'bg-neutral-50',
+      logo: {
+        enabled: true,
+        src: '/Ohh_kebabs.png',
+        alt: 'OHH! Kebabs Logo',
+      },
+    },
+  ],
 
   legal: {
     entityName: '[Your Registered Legal Entity Name]',

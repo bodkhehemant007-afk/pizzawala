@@ -4,8 +4,9 @@ import { businessConfig } from '@/config/business';
 import { formatFullAddress } from '@/utils/formatters';
 
 export function AboutPage() {
-  const { brandName, description, legal, address, serviceOptions, specialties, priceRange } =
+  const { brandName, description, legal, address, serviceOptions, specialties, priceRange, sisterBrands } =
     businessConfig;
+  const brandListText = sisterBrands.map((b) => b.name).join(', ');
 
   return (
     <section className="py-14 sm:py-20">
@@ -61,9 +62,9 @@ export function AboutPage() {
               <dd>{brandName}</dd>
             </div>
             <div>
-              <dt className="font-medium text-neutral-900">Legal Entity</dt>
+              <dt className="font-medium text-neutral-900">Owned Brands</dt>
               <dd>
-                &ldquo;{brandName}&rdquo; is a unit of &ldquo;{legal.entityName}&rdquo;.
+                {brandListText} are units of &ldquo;{legal.entityName}&rdquo;.
               </dd>
             </div>
             <div className="flex items-start gap-2 pt-1">

@@ -5,10 +5,12 @@ import { businessConfig } from '@/config/business';
 import { formatFullAddress } from '@/utils/formatters';
 
 export function BusinessDetailsSection() {
-  const { address, hours, contact, serviceOptions, specialties, legal, brandName } = businessConfig;
+  const { address, hours, contact, serviceOptions, specialties, legal, sisterBrands } =
+    businessConfig;
+  const brandListText = sisterBrands.map((b) => b.name).join(', ');
 
   return (
-    <section className="border-t border-neutral-100 bg-neutral-50/70 py-14 sm:py-16">
+    <section className="border-t border-neutral-100 bg-brand-cream/60 py-14 sm:py-16">
       <Container>
         <div className="mb-10 text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand-crimson">
@@ -88,7 +90,7 @@ export function BusinessDetailsSection() {
             <div>
               <h3 className="text-base font-semibold text-neutral-900">Legal Identity</h3>
               <p className="mt-1 text-sm text-neutral-600">
-                &ldquo;{brandName}&rdquo; is operated by{' '}
+                {brandListText} are operated by{' '}
                 <span className="font-medium text-neutral-900">{legal.entityName}</span>.
               </p>
             </div>
