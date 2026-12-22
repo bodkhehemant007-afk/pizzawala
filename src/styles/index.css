@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+
+  /* Bistro by Pizzawala brand palette */
+  --color-brand-crimson: #9e2a2b;
+  --color-brand-crimson-dark: #7d1f20;
+  --color-brand-gold: #c58b2a;
+  --color-brand-cream: #faf8f5;
+  --color-brand-charcoal: #1f1f1f;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #171717;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+}
