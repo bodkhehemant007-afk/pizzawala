@@ -64,17 +64,30 @@ export interface GalleryPhoto {
   subtitle: string;
 }
 
+export interface RecognitionItem {
+  id: string;
+  years: string;
+  title: string;
+  detail: string;
+  featured?: boolean;
+}
+
 export interface BusinessConfig {
   brandName: string;
   flagshipBrandName: string;
   tagline: string;
+  heroHeadline: string;
+  heroDescription: string;
+  heroMotto: string;
   description: string;
   category: string;
   priceRange: string;
   heroBackgroundSrc: string;
+  awardsImageSrc: string;
   logo: BusinessLogoConfig;
   sisterBrands: SisterBrand[];
   gallery: GalleryPhoto[];
+  recognitions: RecognitionItem[];
   legal: {
     /** Exact legal entity name matching your GST / Udyam / Incorporation certificate. */
     entityName: string;

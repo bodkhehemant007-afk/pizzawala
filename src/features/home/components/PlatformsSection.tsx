@@ -6,7 +6,10 @@ export function PlatformsSection() {
   const { ratings, platforms } = businessConfig;
 
   return (
-    <section className="border-t border-gold/12 bg-obsidian py-20 text-ivory sm:py-26">
+    <section
+      id="reservations"
+      className="border-t border-gold/12 bg-obsidian-soft py-20 text-ivory sm:py-26"
+    >
       <Container>
         <div className="mb-14 text-center">
           <div className="mb-4 inline-flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.28em] text-gold">

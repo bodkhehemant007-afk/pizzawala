@@ -12,12 +12,17 @@ import type { BusinessConfig } from '@/types/business';
 export const businessConfig: BusinessConfig = {
   brandName: 'Pizzawala',
   flagshipBrandName: 'Bistro by Pizzawala',
-  tagline: 'Wood Fired Pizza',
+  tagline: 'Authentic Wood-Fired Pizza',
+  heroHeadline: 'Where Every Slice Tells a Story.',
+  heroDescription:
+    'Experience the art of authentic wood-fired pizza, handcrafted with fresh ingredients, rich flavours and passion.',
+  heroMotto: 'Freshly Baked. Perfectly Crafted. Unforgettably Delicious.',
   description:
     'Casual bistro with a pleasant atmosphere serving wood-fired pizzas and diverse menu options.',
   category: 'Wood-Fired Pizza & Hospitality',
   priceRange: '₹200–400 per person',
   heroBackgroundSrc: '/hero-pizza.webp',
+  awardsImageSrc: '/awards-wall.webp',
 
   logo: {
     enabled: true,
@@ -115,6 +120,47 @@ export const businessConfig: BusinessConfig = {
       alt: 'Cozy terracotta-walled dine-in seating area inside Bistro by Pizzawala',
       caption: 'Warm Bistro Seating',
       subtitle: 'Relaxed casual atmosphere',
+    },
+  ],
+
+  recognitions: [
+    {
+      id: 'best-in-pizza-streak',
+      years: '2024 · 2025 · 2026',
+      title: 'Best in Pizza',
+      detail: 'Recognized three consecutive years for standout wood-fired pizzas.',
+      featured: true,
+    },
+    {
+      id: 'restaurant-guru',
+      years: '2025 · 2026',
+      title: 'Restaurant Guru',
+      detail: 'Recommended dining favourite based on verified guest reviews.',
+      featured: true,
+    },
+    {
+      id: 'zomato-2026',
+      years: '2026',
+      title: 'Zomato Restaurant Awards',
+      detail: 'Top Partner in Pizza — Bistro by Pizzawala, Chhatrapati Sambhajinagar.',
+    },
+    {
+      id: 'swiggy-2025',
+      years: '2025',
+      title: 'Swiggy Restaurant Awards',
+      detail: 'Best in Pizza — Bistro by Pizzawala.',
+    },
+    {
+      id: 'swiggy-green-dot-2024',
+      years: '2024',
+      title: 'Swiggy Green Dot Veg Awards',
+      detail: '#1 Best in Veg Pizza — Bistro by Pizzawala.',
+    },
+    {
+      id: 'divya-marathi-2022',
+      years: '2022',
+      title: 'Divya Marathi Business Excellence Award',
+      detail: 'Honoured for Excellence in Young Entrepreneurship.',
     },
   ],
 
