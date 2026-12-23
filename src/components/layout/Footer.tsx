@@ -6,61 +6,52 @@ import { legalNavItems, mainNavItems } from '@/config/navigation';
 import { formatFullAddress } from '@/utils/formatters';
 
 export function Footer() {
-  const { brandName, sisterBrands, legal, contact, address } = businessConfig;
-  const quotedNames = sisterBrands.map((b) => `"${b.name}"`);
-  const brandNamesList =
-    quotedNames.length > 1
-      ? `${quotedNames.slice(0, -1).join(', ')} & ${quotedNames[quotedNames.length - 1]}`
-      : quotedNames[0];
+  const { brandName, flagshipBrandName, legal, contact, address } = businessConfig;
 
   return (
-    <footer className="bg-brand-espresso text-neutral-300">
-      {/* Structured contact & navigation strip */}
-      <Container className="py-10">
-        <div className="grid gap-8 border-b border-white/10 pb-8 md:grid-cols-3">
+    <footer className="border-t border-gold/20 bg-[#080706] text-stone-muted">
+      <Container className="py-14">
+        <div className="grid gap-10 border-b border-gold/15 pb-10 md:grid-cols-3">
           <div>
             <Link to="/" aria-label={`${brandName} Home`} className="inline-block">
               <BrandLogo size="md" />
             </Link>
-            <p className="mt-3 max-w-xs text-sm leading-relaxed text-neutral-400">
+            <p className="mt-4 max-w-xs text-sm font-light leading-relaxed text-stone-muted">
               {businessConfig.description}
             </p>
           </div>
 
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+            <p className="text-[11px] font-medium uppercase tracking-[0.26em] text-gold">
               Contact &amp; Location
             </p>
-            <address className="mt-2 space-y-1.5 text-sm not-italic text-neutral-300">
-              <p>{formatFullAddress(address)}</p>
+            <address className="mt-4 space-y-2 text-sm font-light not-italic text-ivory/80">
+              <p className="leading-relaxed">{formatFullAddress(address)}</p>
               <p>
-                <a href={contact.phoneHref} className="transition-colors hover:text-white">
+                <a href={contact.phoneHref} className="transition-colors hover:text-gold">
                   {contact.phoneDisplay}
                 </a>
               </p>
               <p>
-                <a href={`mailto:${contact.email}`} className="transition-colors hover:text-white">
+                <a href={`mailto:${contact.email}`} className="transition-colors hover:text-gold">
                   {contact.email}
                 </a>
               </p>
-              {legal.gstNumber && <p className="text-neutral-400">GSTIN: {legal.gstNumber}</p>}
+              {legal.gstNumber && <p className="text-stone-muted">GSTIN: {legal.gstNumber}</p>}
               {legal.fssaiNumber && (
-                <p className="text-neutral-400">FSSAI Lic. No.: {legal.fssaiNumber}</p>
+                <p className="text-stone-muted">FSSAI Lic. No.: {legal.fssaiNumber}</p>
               )}
             </address>
           </div>
 
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+            <p className="text-[11px] font-medium uppercase tracking-[0.26em] text-gold">
               Quick Links
             </p>
-            <ul className="mt-2 space-y-1.5 text-sm">
+            <ul className="mt-4 space-y-2 text-sm font-light">
               {[...mainNavItems, ...legalNavItems].map((item) => (
                 <li key={item.to}>
-                  <Link
-                    to={item.to}
-                    className="text-neutral-300 transition-colors hover:text-white"
-                  >
+                  <Link to={item.to} className="text-ivory/80 transition-colors hover:text-gold">
                     {item.label}
                   </Link>
                 </li>
@@ -69,10 +60,10 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Official legal attribution bar (matches WhatsApp / Meta verification pattern) */}
-        <p className="pt-6 text-center text-xs leading-relaxed text-neutral-200 sm:text-sm">
-          {legal.entityName} | {legal.copyrightYear} | {brandNamesList} are units of &ldquo;
-          {legal.entityName}&rdquo;. | All Rights Reserved
+        {/* Official legal attribution bar */}
+        <p className="pt-7 text-center text-xs font-light tracking-wide text-ivory/75 sm:text-sm">
+          {legal.copyrightYear}. {brandName} &amp; {flagshipBrandName} is a unit of{' '}
+          {legal.entityName}. All Rights Reserved.
         </p>
       </Container>
     </footer>

@@ -19,74 +19,88 @@ export function ContactPage() {
     setSubmitted(true);
   };
 
+  const inputClass =
+    'mt-2 w-full rounded-none border border-gold/25 bg-obsidian px-4 py-3 text-sm text-ivory placeholder:text-stone-muted/60 outline-none transition-colors focus:border-gold';
+
   return (
-    <section className="py-14 sm:py-20">
+    <section className="bg-obsidian py-16 text-ivory sm:py-24">
       <Container>
         <div className="max-w-2xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand-crimson">
-            Contact Us
-          </p>
-          <h1 className="mt-2 font-display text-3xl font-bold text-neutral-900 sm:text-4xl">
-            Get in Touch
+          <div className="mb-4 inline-flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.28em] text-gold">
+            <span className="h-px w-8 bg-gold/60" aria-hidden="true" />
+            <span>Contact Us</span>
+          </div>
+          <h1 className="font-display text-4xl font-semibold text-ivory sm:text-5xl">
+            Get in <em className="italic text-gold">Touch</em>
           </h1>
-          <p className="mt-3 text-base text-neutral-600">
+          <p className="mt-4 text-base font-light text-stone-muted">
             Have a question about our menu, table reservations, group orders, or feedback? Reach out
             to {brandName} directly using the details below.
           </p>
         </div>
 
-        <div className="mt-10 grid gap-8 lg:grid-cols-5">
+        <div className="mt-12 grid gap-8 lg:grid-cols-5">
           {/* Contact Details */}
-          <div className="space-y-5 lg:col-span-2">
-            <div className="rounded-2xl border border-neutral-200 bg-brand-cream/40 p-6">
-              <div className="space-y-5 text-sm">
-                <div className="flex items-start gap-3">
-                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-brand-crimson" />
+          <div className="lg:col-span-2">
+            <div className="rounded-none border border-gold/18 bg-obsidian-card p-7">
+              <div className="space-y-6 text-sm font-light">
+                <div className="flex items-start gap-3.5">
+                  <MapPin className="mt-0.5 h-4.5 w-4.5 shrink-0 text-gold" />
                   <div>
-                    <p className="font-semibold text-neutral-900">Address</p>
-                    <p className="mt-1 text-neutral-600">{formatFullAddress(address)}</p>
+                    <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-gold">
+                      Address
+                    </p>
+                    <p className="mt-1.5 leading-relaxed text-ivory/85">
+                      {formatFullAddress(address)}
+                    </p>
                     <a
                       href={address.googleMapsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-1.5 inline-block font-semibold text-brand-crimson hover:underline"
+                      className="mt-2 inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-gold hover:text-ivory"
                     >
                       Get Directions &rarr;
                     </a>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3">
-                  <Phone className="mt-0.5 h-5 w-5 shrink-0 text-brand-crimson" />
+                <div className="flex items-start gap-3.5">
+                  <Phone className="mt-0.5 h-4.5 w-4.5 shrink-0 text-gold" />
                   <div>
-                    <p className="font-semibold text-neutral-900">Phone</p>
+                    <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-gold">
+                      Phone
+                    </p>
                     <a
                       href={contact.phoneHref}
-                      className="mt-1 block text-neutral-600 hover:text-brand-crimson"
+                      className="mt-1.5 block text-ivory/85 transition-colors hover:text-gold"
                     >
                       {contact.phoneDisplay}
                     </a>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3">
-                  <Mail className="mt-0.5 h-5 w-5 shrink-0 text-brand-crimson" />
+                <div className="flex items-start gap-3.5">
+                  <Mail className="mt-0.5 h-4.5 w-4.5 shrink-0 text-gold" />
                   <div>
-                    <p className="font-semibold text-neutral-900">Email</p>
+                    <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-gold">
+                      Email
+                    </p>
                     <a
                       href={`mailto:${contact.email}`}
-                      className="mt-1 block break-all text-neutral-600 hover:text-brand-crimson"
+                      className="mt-1.5 block break-all text-ivory/85 transition-colors hover:text-gold"
                     >
                       {contact.email}
                     </a>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3">
-                  <Clock className="mt-0.5 h-5 w-5 shrink-0 text-brand-crimson" />
+                <div className="flex items-start gap-3.5">
+                  <Clock className="mt-0.5 h-4.5 w-4.5 shrink-0 text-gold" />
                   <div>
-                    <p className="font-semibold text-neutral-900">Hours</p>
-                    <p className="mt-1 text-neutral-600">{hours.summary}</p>
+                    <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-gold">
+                      Hours
+                    </p>
+                    <p className="mt-1.5 text-ivory/85">{hours.summary}</p>
                   </div>
                 </div>
               </div>
@@ -94,16 +108,19 @@ export function ContactPage() {
           </div>
 
           {/* Inquiry Form */}
-          <div className="rounded-2xl border border-neutral-200 bg-white p-6 sm:p-8 lg:col-span-3">
-            <h2 className="text-lg font-semibold text-neutral-900">Send an Inquiry</h2>
-            <p className="mt-1 text-sm text-neutral-500">
+          <div className="rounded-none border border-gold/18 bg-obsidian-card p-7 sm:p-9 lg:col-span-3">
+            <h2 className="font-display text-3xl font-semibold text-ivory">Send an Inquiry</h2>
+            <p className="mt-1.5 text-sm font-light text-stone-muted">
               Submitting opens your message directly in WhatsApp for a quick response.
             </p>
 
-            <form onSubmit={handleSubmit} className="mt-6 space-y-4">
-              <div className="grid gap-4 sm:grid-cols-2">
+            <form onSubmit={handleSubmit} className="mt-7 space-y-5">
+              <div className="grid gap-5 sm:grid-cols-2">
                 <div>
-                  <label htmlFor="contact-name" className="block text-sm font-medium text-neutral-700">
+                  <label
+                    htmlFor="contact-name"
+                    className="block text-[10px] font-medium uppercase tracking-[0.22em] text-gold"
+                  >
                     Your Name
                   </label>
                   <input
@@ -113,13 +130,13 @@ export function ContactPage() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Enter your name"
-                    className="mt-1.5 w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-900 outline-none transition-colors focus:border-brand-crimson focus:ring-2 focus:ring-brand-crimson/15"
+                    className={inputClass}
                   />
                 </div>
                 <div>
                   <label
                     htmlFor="contact-phone"
-                    className="block text-sm font-medium text-neutral-700"
+                    className="block text-[10px] font-medium uppercase tracking-[0.22em] text-gold"
                   >
                     Phone Number
                   </label>
@@ -130,7 +147,7 @@ export function ContactPage() {
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="+91 98XXXXXXXX"
-                    className="mt-1.5 w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-900 outline-none transition-colors focus:border-brand-crimson focus:ring-2 focus:ring-brand-crimson/15"
+                    className={inputClass}
                   />
                 </div>
               </div>
@@ -138,7 +155,7 @@ export function ContactPage() {
               <div>
                 <label
                   htmlFor="contact-message"
-                  className="block text-sm font-medium text-neutral-700"
+                  className="block text-[10px] font-medium uppercase tracking-[0.22em] text-gold"
                 >
                   Message
                 </label>
@@ -149,20 +166,20 @@ export function ContactPage() {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="How can we help you?"
-                  className="mt-1.5 w-full rounded-xl border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-900 outline-none transition-colors focus:border-brand-crimson focus:ring-2 focus:ring-brand-crimson/15"
+                  className={inputClass}
                 />
               </div>
 
               <button
                 type="submit"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-brand-crimson px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-crimson-dark"
+                className="inline-flex items-center justify-center gap-2.5 rounded-none bg-gold px-7 py-3.5 text-[11px] font-semibold uppercase tracking-[0.22em] text-obsidian transition-colors hover:bg-gold-soft"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
                 Send via WhatsApp
               </button>
 
               {submitted && (
-                <p className="text-sm text-emerald-700">
+                <p className="text-sm text-emerald-400">
                   WhatsApp opened in a new tab with your message ready to send.
                 </p>
               )}

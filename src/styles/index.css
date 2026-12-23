@@ -2,33 +2,42 @@
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-display: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
 
-  /* Pizzawala wood-fired palette (sampled from public/pizzawala.png) */
-  --color-brand-espresso: #181412;
-  --color-brand-espresso-soft: #241d1a;
+  /* Fine-dining dark obsidian & champagne-gold palette */
+  --color-obsidian: #0b0a08;
+  --color-obsidian-soft: #110e0b;
+  --color-obsidian-card: #15120e;
+  --color-ivory: #f5f0e6;
+  --color-stone-muted: #aba293;
+  --color-gold: #d6b46c;
+  --color-gold-soft: #c9a66b;
+  --color-gold-deep: #b3904c;
+
+  /* Kept aliases for brand consistency */
+  --color-brand-espresso: #0b0a08;
+  --color-brand-espresso-deep: #080706;
+  --color-brand-espresso-soft: #15120e;
   --color-brand-brick: #9e4731;
   --color-brand-brick-dark: #7e3523;
   --color-brand-flame: #f1ae43;
-  --color-brand-cream: #faf7f2;
-
-  /* Aliases kept for consistency across pages */
-  --color-brand-crimson: #9e4731;
-  --color-brand-crimson-dark: #7e3523;
-  --color-brand-gold: #f1ae43;
-  --color-brand-charcoal: #181412;
+  --color-brand-champagne: #d6b46c;
+  --color-brand-champagne-dark: #c4a055;
+  --color-brand-cream: #15120e;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
-    background-color: #ffffff;
-    color: #171717;
+    background-color: #0b0a08;
+    color: #f5f0e6;
   }
 
   body {
     margin: 0;
     min-height: 100vh;
+    background-color: #0b0a08;
+    color: #f5f0e6;
   }
 }

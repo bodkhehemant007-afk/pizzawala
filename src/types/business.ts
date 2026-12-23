@@ -56,6 +56,14 @@ export interface NavItem {
   to: string;
 }
 
+export interface GalleryPhoto {
+  id: string;
+  src: string;
+  alt: string;
+  caption: string;
+  subtitle: string;
+}
+
 export interface BusinessConfig {
   brandName: string;
   flagshipBrandName: string;
@@ -63,8 +71,10 @@ export interface BusinessConfig {
   description: string;
   category: string;
   priceRange: string;
+  heroBackgroundSrc: string;
   logo: BusinessLogoConfig;
   sisterBrands: SisterBrand[];
+  gallery: GalleryPhoto[];
   legal: {
     /** Exact legal entity name matching your GST / Udyam / Incorporation certificate. */
     entityName: string;

@@ -4,11 +4,10 @@ import type { BusinessConfig } from '@/types/business';
  * Single source of truth for Pizzawala & its family of brands.
  *
  * BEFORE SUBMITTING FOR WHATSAPP BUSINESS API / META VERIFICATION:
- * 1. Replace `legal.entityName` with your exact registered legal name (GST / Udyam / LLP / Pvt Ltd).
- * 2. Replace `contact.email` with an active email on your own verified domain.
- * 3. Update `hours.detail` with your exact opening time.
- * 4. Optionally fill in `legal.gstNumber` and `legal.fssaiNumber` (hidden when empty).
- * 5. Replace the platform URLs below with your exact Swiggy / Zomato / District / magicpin listing links.
+ * 1. Replace `contact.email` with an active email on your own verified domain.
+ * 2. Update `hours.detail` with your exact opening time.
+ * 3. Optionally fill in `legal.gstNumber` and `legal.fssaiNumber` (hidden when empty).
+ * 4. Replace the platform URLs below with your exact Swiggy / Zomato / District / magicpin listing links.
  */
 export const businessConfig: BusinessConfig = {
   brandName: 'Pizzawala',
@@ -18,6 +17,7 @@ export const businessConfig: BusinessConfig = {
     'Casual bistro with a pleasant atmosphere serving wood-fired pizzas and diverse menu options.',
   category: 'Wood-Fired Pizza & Hospitality',
   priceRange: '₹200–400 per person',
+  heroBackgroundSrc: '/hero-pizza.webp',
 
   logo: {
     enabled: true,
@@ -80,8 +80,46 @@ export const businessConfig: BusinessConfig = {
     },
   ],
 
+  gallery: [
+    {
+      id: 'slice-pull',
+      src: '/pizzawal-3.webp',
+      alt: 'Wood-fired pizza slice lifted hot from the board at Pizzawala',
+      caption: 'Fresh From the Oven',
+      subtitle: 'Signature wood-fired crust',
+    },
+    {
+      id: 'margherita-board',
+      src: '/pizzawala-2.webp',
+      alt: 'Handcrafted basil and cheese wood-fired pizza on rustic wooden board',
+      caption: 'Herb & Mozzarella',
+      subtitle: 'Served on rustic wood',
+    },
+    {
+      id: 'olive-corn',
+      src: '/pizzawala-4.webp',
+      alt: 'Cheesy pizza topped with black olives, sweet corn, and bell peppers',
+      caption: 'Classic Veg Supreme',
+      subtitle: 'Olives, corn & peppers',
+    },
+    {
+      id: 'jalapeno-olive',
+      src: '/pizzawala-3.webp',
+      alt: 'Top-down view of jalapeño and black olive wood-fired pizza with condiments',
+      caption: 'Jalapeño & Olive',
+      subtitle: 'Loaded golden cheese',
+    },
+    {
+      id: 'interior-space',
+      src: '/pizzawala-1.webp',
+      alt: 'Cozy terracotta-walled dine-in seating area inside Bistro by Pizzawala',
+      caption: 'Warm Bistro Seating',
+      subtitle: 'Relaxed casual atmosphere',
+    },
+  ],
+
   legal: {
-    entityName: '[Your Registered Legal Entity Name]',
+    entityName: 'Hemant Sadashiv Bodkhe',
     copyrightYear: 2026,
     gstNumber: '',
     fssaiNumber: '',
@@ -95,14 +133,13 @@ export const businessConfig: BusinessConfig = {
   },
 
   address: {
-    line1: 'Plot No. G, 13, MGM Rd',
-    area: 'Town Centre, Cidco',
+    line1: 'Pizzawala, Shop No. 5, Adinath Presidio, Near Renuka Gas Agency',
+    area: 'Ulkanagari',
     city: 'Chhatrapati Sambhajinagar',
     state: 'Maharashtra',
-    postalCode: '431003',
+    postalCode: '431009',
     country: 'India',
-    googleMapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Bistro+by+Pizzawala+Plot+No+G+13+MGM+Rd+Town+Centre+Cidco+Chhatrapati+Sambhajinagar+Maharashtra+431003',
+    googleMapsUrl: 'https://maps.app.goo.gl/8SvVTAycvBpatcqE6',
   },
 
   hours: {
@@ -119,7 +156,7 @@ export const businessConfig: BusinessConfig = {
       platform: 'Google',
       score: '4.5/5',
       countLabel: '1,209 reviews',
-      url: 'https://www.google.com/maps/search/?api=1&query=Bistro+by+Pizzawala+Chhatrapati+Sambhajinagar',
+      url: 'https://maps.app.goo.gl/8SvVTAycvBpatcqE6',
     },
     {
       platform: 'Swiggy',
