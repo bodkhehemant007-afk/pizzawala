@@ -73,19 +73,13 @@ export function BrandHero() {
             {heroDescription}
           </p>
 
-          {/* Pill CTA buttons mirroring ATIX: ember-orange primary + dark glass secondary */}
-          <div className="mt-8 flex flex-col items-center gap-3.5 sm:flex-row sm:justify-center lg:justify-start">
+          {/* Primary CTA button */}
+          <div className="mt-8 flex justify-center lg:justify-start">
             <a
               href="#reservations"
-              className="inline-flex w-full items-center justify-center rounded-full bg-ember px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_28px_rgba(229,101,46,0.32)] transition-all hover:bg-ember-dark sm:w-auto"
+              className="inline-flex w-full items-center justify-center rounded-full bg-ember px-8 py-3.5 text-sm font-semibold text-white shadow-[0_10px_28px_rgba(229,101,46,0.32)] transition-all hover:bg-ember-dark sm:w-auto"
             >
               Order Now
-            </a>
-            <a
-              href="#gallery"
-              className="inline-flex w-full items-center justify-center rounded-full border border-white/25 bg-black/30 px-7 py-3.5 text-sm font-semibold text-ivory backdrop-blur-sm transition-all hover:border-gold/70 hover:text-gold sm:w-auto"
-            >
-              Explore Menu
             </a>
           </div>
 
