@@ -18,11 +18,10 @@ export const businessConfig: BusinessConfig = {
     'Experience the art of authentic wood-fired pizza, handcrafted with fresh ingredients, rich flavours and passion.',
   heroMotto: 'Freshly Baked. Perfectly Crafted. Unforgettably Delicious.',
   description:
-    'Casual bistro with a pleasant atmosphere serving wood-fired pizzas and diverse menu options.',
+    'Experience the magic of handcrafted artisan pizzas, baked at 450°C+ for the perfect crust, irresistible flavours and a signature smoky finish. Indulge in our crazy, wood-fired sandwiches, crafted to surprise your taste buds, and pair it all with beautifully brewed coffee. At PIZZAWALA, every bite is an expression of culinary artistry, passion and unforgettable indulgence.',
   category: 'Wood-Fired Pizza & Hospitality',
   priceRange: '₹200–400 per person',
-  heroBackgroundSrc: '/hero-pizza.webp',
-  awardsImageSrc: '/awards-wall.webp',
+  heroBackgroundSrc: '/hero-bg.webp',
 
   logo: {
     enabled: true,
@@ -41,9 +40,11 @@ export const businessConfig: BusinessConfig = {
     {
       id: 'bistro-by-pizzawala',
       name: 'Bistro by Pizzawala',
-      category: 'Wood-Fired Bistro',
+      category: 'Global Flavours · Signature Experiences',
       description:
-        'Casual bistro serving wood-fired pizzas, butter chicken pizza, pasta, and sizzlers.',
+        'A world of authentic wood-fired pizzas, exquisite Italian, Continental & Chinese cuisine, paired with crazy signature drinks. Where global flavours meet extraordinary experiences!',
+      phoneDisplay: '+91 89830 07441',
+      phoneHref: 'tel:+918983007441',
       surfaceClass: 'bg-brand-cream',
       logo: {
         enabled: true,
@@ -53,14 +54,17 @@ export const businessConfig: BusinessConfig = {
     },
     {
       id: 'cliff',
-      name: 'Cliff',
-      category: 'Hospitality & Dining',
-      description: 'Signature café and dining concept crafted for relaxed gatherings.',
+      name: 'Cliff All Day Dining & Bar',
+      category: 'Dining and Bar Experience',
+      description:
+        'From irresistible culinary creations to an inviting ambience and vibrant bar experience, Cliff brings together everything that makes an evening truly special.',
+      phoneDisplay: '+91 91729 09111',
+      phoneHref: 'tel:+919172909111',
       surfaceClass: 'bg-white',
       logo: {
         enabled: true,
         src: '/cliff_logo.png',
-        alt: 'Cliff Logo',
+        alt: 'Cliff All Day Dining & Bar Logo',
         // Exact crop to the 580x580 orange circle centered inside 2480x1740 cliff_logo.png
         crop: {
           widthPercent: '427.6%',
@@ -74,8 +78,11 @@ export const businessConfig: BusinessConfig = {
     {
       id: 'ohh-kebabs',
       name: 'OHH! Kebabs',
-      category: 'Kebabs & Grills',
-      description: 'Bold, flame-grilled kebabs and comforting spice-forward plates.',
+      category: 'The Finest Kebab & Grilling Experience',
+      description:
+        'A celebration of authentic flavours, rich marinades, aromatic spices and perfectly grilled delicacies. Crafted with passion and served with perfection, every kebab offers an irresistible blend of smoky goodness, exquisite taste and culinary indulgence. A true destination for those who appreciate the finer art of dining.',
+      phoneDisplay: '+91 80555 66544',
+      phoneHref: 'tel:+918055566544',
       surfaceClass: 'bg-neutral-50',
       logo: {
         enabled: true,
@@ -118,7 +125,7 @@ export const businessConfig: BusinessConfig = {
       id: 'interior-space',
       src: '/pizzawala-1.webp',
       alt: 'Cozy terracotta-walled dine-in seating area inside Bistro by Pizzawala',
-      caption: 'Warm Bistro Seating',
+      caption: 'Warm Seating',
       subtitle: 'Relaxed casual atmosphere',
     },
   ],
@@ -134,27 +141,27 @@ export const businessConfig: BusinessConfig = {
     {
       id: 'restaurant-guru',
       years: '2025 · 2026',
-      title: 'Restaurant Guru',
-      detail: 'Recommended dining favourite based on verified guest reviews.',
+      title: 'Restaurant Guru – Best in Pizza',
+      detail: 'Best in Pizza — Recommended dining favourite based on verified guest reviews.',
       featured: true,
     },
     {
       id: 'zomato-2026',
       years: '2026',
       title: 'Zomato Restaurant Awards',
-      detail: 'Top Partner in Pizza — Bistro by Pizzawala, Chhatrapati Sambhajinagar.',
+      detail: 'Top Partner in Pizza — PIZZAWALA, Chhatrapati Sambhajinagar.',
     },
     {
       id: 'swiggy-2025',
       years: '2025',
       title: 'Swiggy Restaurant Awards',
-      detail: 'Best in Pizza — Bistro by Pizzawala.',
+      detail: 'Best in Pizza — PIZZAWALA.',
     },
     {
       id: 'swiggy-green-dot-2024',
       years: '2024',
       title: 'Swiggy Green Dot Veg Awards',
-      detail: '#1 Best in Veg Pizza — Bistro by Pizzawala.',
+      detail: '#1 Best in Veg Pizza — PIZZAWALA.',
     },
     {
       id: 'divya-marathi-2022',
@@ -172,10 +179,10 @@ export const businessConfig: BusinessConfig = {
   },
 
   contact: {
-    phoneDisplay: '+91 89830 07441',
-    phoneHref: 'tel:+918983007441',
-    whatsappNumber: '918983007441',
-    email: 'contact@bistrobypizzawala.com',
+    phoneDisplay: '+91 85300 17441',
+    phoneHref: 'tel:+918530017441',
+    whatsappNumber: '918530017441',
+    email: 'bistrobypizzawala@gmail.com',
   },
 
   address: {
@@ -189,13 +196,17 @@ export const businessConfig: BusinessConfig = {
   },
 
   hours: {
-    summary: 'Open Daily · Closes 12:00 AM',
-    detail: 'Monday – Sunday · Closes 12:00 AM (update opening time in src/config/business.ts)',
+    summary: 'Open Daily · 11:00 AM – 12:00 AM',
+    detail: 'Monday – Sunday · 11:00 AM – 12:00 AM',
   },
 
-  serviceOptions: ['Dine-in', 'Outdoor seating', 'Vegetarian options', 'Delivery & Takeaway'],
-
-  specialties: ['Wood-Fired Pizzas', 'Butter Chicken Pizza', 'Pasta', 'Sizzlers'],
+  serviceOptions: [
+    'Dine-in',
+    'Outdoor seating',
+    'Vegetarian options',
+    'Delivery & Takeaway',
+    'Pizza catering',
+  ],
 
   ratings: [
     {
@@ -206,20 +217,20 @@ export const businessConfig: BusinessConfig = {
     },
     {
       platform: 'Swiggy',
-      score: '3.9/5',
-      countLabel: '3,000 reviews',
+      score: '4.3/5',
+      countLabel: '',
       url: 'https://www.swiggy.com',
     },
     {
       platform: 'Zomato',
-      score: '3.8/5',
-      countLabel: '38 votes',
+      score: '4.5/5',
+      countLabel: '',
       url: 'https://www.zomato.com',
     },
     {
       platform: 'magicpin',
-      score: '3.8/5',
-      countLabel: '3,817 votes',
+      score: '4.1/5',
+      countLabel: '',
       url: 'https://magicpin.in',
     },
   ],

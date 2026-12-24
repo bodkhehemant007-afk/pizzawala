@@ -11,7 +11,6 @@ export function AboutPage() {
     legal,
     address,
     serviceOptions,
-    specialties,
     priceRange,
   } = businessConfig;
 
@@ -31,30 +30,16 @@ export function AboutPage() {
           sizzlers, and vegetarian-friendly options.
         </p>
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2">
-          <div className="rounded-none border border-gold/18 bg-obsidian-card p-6">
-            <h2 className="font-display text-2xl font-semibold text-ivory">Service Options</h2>
-            <ul className="mt-4 space-y-2.5 text-sm font-light text-ivory/80">
-              {serviceOptions.map((item) => (
-                <li key={item} className="flex items-center gap-2.5">
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className="rounded-none border border-gold/18 bg-obsidian-card p-6">
-            <h2 className="font-display text-2xl font-semibold text-ivory">Popular Dishes</h2>
-            <ul className="mt-4 space-y-2.5 text-sm font-light text-ivory/80">
-              {specialties.map((item) => (
-                <li key={item} className="flex items-center gap-2.5">
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
+        <div className="mt-10 rounded-none border border-gold/18 bg-obsidian-card p-7">
+          <h2 className="font-display text-2xl font-semibold text-ivory">Service Options</h2>
+          <ul className="mt-4 grid gap-3 text-sm font-light text-ivory/80 sm:grid-cols-2">
+            {serviceOptions.map((item) => (
+              <li key={item} className="flex items-center gap-2.5">
+                <CheckCircle2 className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="mt-8 rounded-none border border-gold/18 bg-obsidian-card p-7">

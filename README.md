@@ -75,4 +75,4 @@ Before submitting your website to Meta:
    - Replace the Swiggy / Zomato / District / magicpin base URLs with your exact listing links.
 2. **Deploy over HTTPS** on your own custom domain (e.g., Vercel, Netlify, or Cloudflare Pages). Note: configure SPA fallback rewrites so direct visits to `/privacy-policy`, `/terms`, `/contact`, and `/about` return `index.html` instead of a 404.
 3. **Verify your domain** inside Meta Business Suite (**Brand Safety → Domains**) using DNS TXT record or the commented meta tag in `index.html`.
-4. **Match everything exactly**: Business name, legal entity name, address, phone number (`+91 89830 07441`), and email must match across your website, Meta Business Portfolio, and uploaded legal documents.
+4. **Match everything exactly**: Business name, legal entity name, address, phone number (`+91 85300 17441`), and email must match across your website, Meta Business Portfolio, and uploaded legal documents.

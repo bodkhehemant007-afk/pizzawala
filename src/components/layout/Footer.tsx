@@ -9,14 +9,14 @@ export function Footer() {
   const { brandName, flagshipBrandName, legal, contact, address } = businessConfig;
 
   return (
-    <footer className="border-t border-gold/20 bg-[#080706] text-stone-muted">
+    <footer className="border-t border-white/[0.08] bg-[#090605] text-stone-muted">
       <Container className="py-14">
         <div className="grid gap-10 border-b border-gold/15 pb-10 md:grid-cols-3">
           <div>
             <Link to="/" aria-label={`${brandName} Home`} className="inline-block">
               <BrandLogo size="md" />
             </Link>
-            <p className="mt-4 max-w-xs text-sm font-light leading-relaxed text-stone-muted">
+            <p className="mt-4 max-w-sm text-sm font-light leading-relaxed text-stone-muted">
               {businessConfig.description}
             </p>
           </div>

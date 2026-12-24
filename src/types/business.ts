@@ -34,6 +34,8 @@ export interface SisterBrand {
   name: string;
   category: string;
   description: string;
+  phoneDisplay: string;
+  phoneHref: string;
   logo: BusinessLogoConfig;
   surfaceClass: string;
 }
@@ -83,7 +85,6 @@ export interface BusinessConfig {
   category: string;
   priceRange: string;
   heroBackgroundSrc: string;
-  awardsImageSrc: string;
   logo: BusinessLogoConfig;
   sisterBrands: SisterBrand[];
   gallery: GalleryPhoto[];
@@ -100,7 +101,7 @@ export interface BusinessConfig {
   contact: {
     phoneDisplay: string;
     phoneHref: string;
-    /** International digits-only format for WhatsApp links (e.g. 918983007441). */
+    /** International digits-only format for WhatsApp links (e.g. 918530017441). */
     whatsappNumber: string;
     /** Recommended: use an email on your verified custom domain before Meta review. */
     email: string;
@@ -111,7 +112,6 @@ export interface BusinessConfig {
     detail: string;
   };
   serviceOptions: string[];
-  specialties: string[];
   ratings: BusinessRating[];
   platforms: OrderingPlatform[];
   lastPolicyUpdate: string;
