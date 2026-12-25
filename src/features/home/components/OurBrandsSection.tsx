@@ -33,7 +33,7 @@ export function OurBrandsSection() {
                 className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-obsidian-card transition-all duration-300 hover:-translate-y-1 hover:border-ember/50 hover:shadow-[0_20px_50px_rgba(0,0,0,0.45)]"
               >
                 {/* Clean logo showcase */}
-                <div className="flex h-48 items-center justify-center border-b border-white/[0.08] bg-[#100c09] p-8">
+                <div className="flex h-52 items-center justify-center border-b border-white/[0.08] bg-[#100c09] p-6">
                   {isKebabs ? (
                     <div className="rounded-xl bg-[#f5efe3] px-5 py-3 shadow-md transition-transform duration-300 group-hover:scale-105">
                       <LogoImage logo={brand.logo} className="h-16 w-auto max-w-full" />
@@ -43,7 +43,7 @@ export function OurBrandsSection() {
                       logo={brand.logo}
                       className={
                         brand.logo.crop
-                          ? 'w-28 drop-shadow-[0_8px_20px_rgba(251,166,64,0.25)] transition-transform duration-300 group-hover:scale-105'
+                          ? 'h-36 w-auto max-w-full drop-shadow-[0_8px_20px_rgba(251,166,64,0.2)] transition-transform duration-300 group-hover:scale-105'
                           : `h-24 w-auto max-w-full transition-transform duration-300 group-hover:scale-105 ${
                               isBistro ? 'brightness-0 invert opacity-95' : ''
                             }`

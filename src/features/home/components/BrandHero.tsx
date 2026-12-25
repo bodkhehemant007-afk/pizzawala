@@ -16,10 +16,8 @@ export function BrandHero() {
     address,
     hours,
     heroBackgroundSrc,
-    recognitions,
   } = businessConfig;
 
-  const featuredRecognitions = recognitions.filter((item) => item.featured);
   const whatsappUrl = buildWhatsAppUrl(
     contact.whatsappNumber,
     `Hello ${brandName}, I would like to inquire about ${flagshipBrandName} and your hospitality brands.`,
@@ -89,20 +87,25 @@ export function BrandHero() {
             <span>{heroMotto}</span>
           </p>
 
-          {/* Bottom ATIX-style golden serif stats / recognition row */}
-          <div className="mt-9 flex flex-wrap items-start justify-center gap-x-10 gap-y-5 border-t border-white/10 pt-7 lg:justify-start">
-            {featuredRecognitions.map((item) => (
-              <a key={item.id} href="#recognition" className="group text-center lg:text-left">
-                <p className="font-display text-2xl font-bold leading-none text-gold transition-colors group-hover:text-ember sm:text-[1.65rem]">
-                  {item.title}
+          {/* Bottom structured recognition & quick contact row */}
+          <div className="mt-9 flex flex-col items-center gap-x-10 gap-y-5 border-t border-white/10 pt-7 sm:flex-row sm:flex-wrap sm:items-start sm:justify-center lg:justify-start">
+            <a href="#recognition" className="group text-center lg:text-left">
+              <p className="font-display text-xl font-bold leading-snug text-gold transition-colors group-hover:text-ember sm:text-[1.45rem]">
+                Best in Pizza &ndash; Restaurant Awards
+              </p>
+              <div className="mt-2 space-y-1 text-xs font-medium tracking-[0.06em] text-ivory/85">
+                <p>
+                  <span className="text-stone-muted">Swiggy &ndash;</span> 2025, 2026
                 </p>
-                <p className="mt-1.5 text-[10px] font-medium uppercase tracking-[0.16em] text-stone-muted">
-                  {item.years.replace(/ · /g, ', ')}
+                <p>
+                  <span className="text-stone-muted">Zomato &ndash;</span> 2024, 2025, 2026
                 </p>
-              </a>
-            ))}
+              </div>
+            </a>
 
-            <div className="flex flex-col items-center gap-1.5 lg:items-start">
+            <div className="hidden h-14 w-px bg-white/10 sm:block" aria-hidden="true" />
+
+            <div className="flex flex-col items-center gap-2 sm:pt-1 lg:items-start">
               <a
                 href={contact.phoneHref}
                 className="inline-flex items-center gap-1.5 text-xs font-medium text-ivory transition-colors hover:text-gold"

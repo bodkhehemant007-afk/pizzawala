@@ -58,12 +58,16 @@ export interface NavItem {
   to: string;
 }
 
+export type GalleryCategory = 'food' | 'interior';
+
 export interface GalleryPhoto {
   id: string;
   src: string;
   alt: string;
   caption: string;
   subtitle: string;
+  category: GalleryCategory;
+  featured?: boolean;
 }
 
 export interface RecognitionItem {
