@@ -5,8 +5,7 @@ import { businessConfig } from '@/config/business';
 import { formatFullAddress } from '@/utils/formatters';
 
 export function BusinessDetailsSection() {
-  const { address, hours, contact, serviceOptions, legal, brandName, flagshipBrandName } =
-    businessConfig;
+  const { address, hours, contact, serviceOptions, legal } = businessConfig;
 
   return (
     <section
@@ -82,7 +81,7 @@ export function BusinessDetailsSection() {
             <div>
               <h3 className="font-display text-2xl font-bold text-ivory">Legal Identity</h3>
               <p className="mt-1.5 text-sm font-normal text-stone-muted">
-                {brandName} &amp; {flagshipBrandName} is a unit of{' '}
+                {legal.unitName} is a unit of{' '}
                 <span className="font-medium text-ivory">{legal.entityName}</span>.
               </p>
             </div>

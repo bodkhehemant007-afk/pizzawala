@@ -3,8 +3,7 @@ import { businessConfig } from '@/config/business';
 import { formatFullAddress } from '@/utils/formatters';
 
 export function TermsPage() {
-  const { brandName, flagshipBrandName, legal, contact, address, lastPolicyUpdate } =
-    businessConfig;
+  const { brandName, legal, contact, address, lastPolicyUpdate } = businessConfig;
 
   return (
     <section className="bg-obsidian py-16 text-ivory sm:py-24">
@@ -27,11 +26,9 @@ export function TermsPage() {
             </h2>
             <p className="mt-2">
               By accessing this website or engaging with{' '}
-              <strong className="font-medium text-ivory">
-                {brandName} &amp; {flagshipBrandName}
-              </strong>{' '}
-              (a unit of <strong className="font-medium text-ivory">{legal.entityName}</strong>)
-              through phone, email, or WhatsApp, you agree to these Terms of Service.
+              <strong className="font-medium text-ivory">{legal.unitName}</strong> (a unit of{' '}
+              <strong className="font-medium text-ivory">{legal.entityName}</strong>) through phone,
+              email, or WhatsApp, you agree to these Terms of Service.
             </p>
           </section>
 
@@ -42,7 +39,7 @@ export function TermsPage() {
             <p className="mt-2">
               Menu items, prices, operating hours, and promotional offers are subject to change
               without prior notice. Third-party ordering and reservation links (such as Swiggy,
-              Zomato, and District) are governed by the respective platform&rsquo;s terms.
+              Zomato) are governed by the respective platform&rsquo;s terms.
             </p>
           </section>
 

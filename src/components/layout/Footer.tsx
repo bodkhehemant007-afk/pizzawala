@@ -6,7 +6,7 @@ import { legalNavItems, mainNavItems } from '@/config/navigation';
 import { formatFullAddress } from '@/utils/formatters';
 
 export function Footer() {
-  const { brandName, flagshipBrandName, legal, contact, address } = businessConfig;
+  const { brandName, legal, contact, address } = businessConfig;
 
   return (
     <footer className="border-t border-white/[0.08] bg-[#090605] text-stone-muted">
@@ -16,9 +16,6 @@ export function Footer() {
             <Link to="/" aria-label={`${brandName} Home`} className="inline-block">
               <BrandLogo size="md" />
             </Link>
-            <p className="mt-4 max-w-sm text-sm font-light leading-relaxed text-stone-muted">
-              {businessConfig.description}
-            </p>
           </div>
 
           <div>
@@ -62,8 +59,8 @@ export function Footer() {
 
         {/* Official legal attribution bar */}
         <p className="pt-7 text-center text-xs font-light tracking-wide text-ivory/75 sm:text-sm">
-          {legal.copyrightYear}. {brandName} &amp; {flagshipBrandName} is a unit of{' '}
-          {legal.entityName}. All Rights Reserved.
+          {legal.copyrightYear}. {legal.unitName} is a unit of {legal.entityName}. All Rights
+          Reserved.
         </p>
       </Container>
     </footer>

@@ -76,6 +76,8 @@ export interface RecognitionItem {
   title: string;
   detail: string;
   featured?: boolean;
+  logoSrc?: string;
+  logoAlt?: string;
 }
 
 export interface BusinessConfig {
@@ -94,6 +96,8 @@ export interface BusinessConfig {
   gallery: GalleryPhoto[];
   recognitions: RecognitionItem[];
   legal: {
+    /** Legal brand unit label shown in copyright & verification clauses. */
+    unitName: string;
     /** Exact legal entity name matching your GST / Udyam / Incorporation certificate. */
     entityName: string;
     copyrightYear: number;

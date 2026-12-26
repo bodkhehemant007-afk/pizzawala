@@ -4,7 +4,7 @@ import { LogoImage } from '@/components/common/BrandLogo';
 import { businessConfig } from '@/config/business';
 
 export function OurBrandsSection() {
-  const { brandName, flagshipBrandName, sisterBrands, legal } = businessConfig;
+  const { sisterBrands, legal } = businessConfig;
 
   return (
     <section id="brands" className="relative bg-obsidian-soft py-20 text-ivory sm:py-26">
@@ -79,7 +79,7 @@ export function OurBrandsSection() {
         </div>
 
         <p className="mt-10 text-center text-xs font-normal text-stone-muted">
-          {brandName} &amp; {flagshipBrandName} is a unit of{' '}
+          {legal.unitName} is a unit of{' '}
           <span className="font-medium text-ivory">{legal.entityName}</span>.
         </p>
       </Container>

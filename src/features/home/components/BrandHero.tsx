@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Flame, MessageCircle, Phone } from 'lucide-react';
 import { BrandLogo } from '@/components/common/BrandLogo';
 import { Container } from '@/components/common/Container';
@@ -73,12 +74,12 @@ export function BrandHero() {
 
           {/* Primary CTA button */}
           <div className="mt-8 flex justify-center lg:justify-start">
-            <a
-              href="#reservations"
+            <Link
+              to="/contact#order-form"
               className="inline-flex w-full items-center justify-center rounded-full bg-ember px-8 py-3.5 text-sm font-semibold text-white shadow-[0_10px_28px_rgba(229,101,46,0.32)] transition-all hover:bg-ember-dark sm:w-auto"
             >
               Order Now
-            </a>
+            </Link>
           </div>
 
           {/* Motto line */}
@@ -93,12 +94,26 @@ export function BrandHero() {
               <p className="font-display text-xl font-bold leading-snug text-gold transition-colors group-hover:text-ember sm:text-[1.45rem]">
                 Best in Pizza &ndash; Restaurant Awards
               </p>
-              <div className="mt-2 space-y-1 text-xs font-medium tracking-[0.06em] text-ivory/85">
-                <p>
-                  <span className="text-stone-muted">Swiggy &ndash;</span> 2025, 2026
+              <div className="mt-2.5 space-y-1.5 text-xs font-medium tracking-[0.06em] text-ivory/85">
+                <p className="flex items-center justify-center gap-2 lg:justify-start">
+                  <img
+                    src="/swiggy-logo.webp"
+                    alt="Swiggy"
+                    className="h-5 w-5 rounded-[5px] object-cover shadow-sm"
+                  />
+                  <span>
+                    <span className="text-stone-muted">Swiggy &ndash;</span> 2025, 2026
+                  </span>
                 </p>
-                <p>
-                  <span className="text-stone-muted">Zomato &ndash;</span> 2024, 2025, 2026
+                <p className="flex items-center justify-center gap-2 lg:justify-start">
+                  <img
+                    src="/zomato-logo.webp"
+                    alt="Zomato"
+                    className="h-5 w-5 rounded-[5px] object-cover shadow-sm"
+                  />
+                  <span>
+                    <span className="text-stone-muted">Zomato &ndash;</span> 2024, 2025, 2026
+                  </span>
                 </p>
               </div>
             </a>

@@ -3,8 +3,7 @@ import { businessConfig } from '@/config/business';
 import { formatFullAddress } from '@/utils/formatters';
 
 export function PrivacyPolicyPage() {
-  const { brandName, flagshipBrandName, legal, contact, address, lastPolicyUpdate } =
-    businessConfig;
+  const { brandName, legal, contact, address, lastPolicyUpdate } = businessConfig;
 
   return (
     <section className="bg-obsidian py-16 text-ivory sm:py-24">
@@ -25,11 +24,9 @@ export function PrivacyPolicyPage() {
             <h2 className="font-display text-2xl font-semibold text-ivory">1. Who We Are</h2>
             <p className="mt-2">
               This Privacy Policy explains how{' '}
-              <strong className="font-medium text-ivory">
-                {brandName} &amp; {flagshipBrandName}
-              </strong>{' '}
-              (a unit of <strong className="font-medium text-ivory">{legal.entityName}</strong>)
-              collects, uses, and protects your information when you visit our website or
+              <strong className="font-medium text-ivory">{legal.unitName}</strong> (a unit of{' '}
+              <strong className="font-medium text-ivory">{legal.entityName}</strong>) collects,
+              uses, and protects your information when you visit our website or
               communicate with us via phone, email, or the WhatsApp Business Platform.
             </p>
           </section>

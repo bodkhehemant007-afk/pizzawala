@@ -6,7 +6,6 @@ import { formatFullAddress } from '@/utils/formatters';
 export function AboutPage() {
   const {
     brandName,
-    flagshipBrandName,
     description,
     legal,
     address,
@@ -61,7 +60,7 @@ export function AboutPage() {
                 Legal Entity
               </dt>
               <dd className="mt-1 text-ivory/90">
-                {brandName} &amp; {flagshipBrandName} is a unit of{' '}
+                {legal.unitName} is a unit of{' '}
                 <strong className="font-semibold text-ivory">{legal.entityName}</strong>.
               </dd>
             </div>

@@ -7,7 +7,7 @@ import type { BusinessConfig } from '@/types/business';
  * 1. Replace `contact.email` with an active email on your own verified domain.
  * 2. Update `hours.detail` with your exact opening time.
  * 3. Optionally fill in `legal.gstNumber` and `legal.fssaiNumber` (hidden when empty).
- * 4. Replace the platform URLs below with your exact Swiggy / Zomato / District / magicpin listing links.
+ * 4. Replace the platform URLs below with your exact Swiggy / Zomato / magicpin listing links.
  */
 export const businessConfig: BusinessConfig = {
   brandName: 'Pizzawala',
@@ -103,10 +103,10 @@ export const businessConfig: BusinessConfig = {
       featured: true,
     },
     {
-      id: 'calzone-dip',
+      id: 'puff-dip',
       src: '/post-6.webp',
-      alt: 'Hand dipping golden wood-fired garlic calzone into creamy orange sauce',
-      caption: 'Stuffed Calzone',
+      alt: 'Hand dipping golden wood-fired puff into creamy orange sauce',
+      caption: 'Puff',
       subtitle: 'Served with house dip',
       category: 'food',
       featured: true,
@@ -158,10 +158,10 @@ export const businessConfig: BusinessConfig = {
       category: 'food',
     },
     {
-      id: 'calzone-board',
+      id: 'puff-board',
       src: '/post-5.webp',
-      alt: 'Golden baked herb calzone served on rustic wooden board with dip',
-      caption: 'Garlic Herb Calzone',
+      alt: 'Golden baked herb puff served on rustic wooden board with dip',
+      caption: 'Garlic Herb Puff',
       subtitle: 'Baked fresh to order',
       category: 'food',
     },
@@ -237,18 +237,24 @@ export const businessConfig: BusinessConfig = {
       years: '2026',
       title: 'Zomato Restaurant Awards',
       detail: 'Top Partner in Pizza — PIZZAWALA, Chhatrapati Sambhajinagar.',
+      logoSrc: '/zomato-logo.webp',
+      logoAlt: 'Zomato logo',
     },
     {
       id: 'swiggy-2025',
       years: '2025',
       title: 'Swiggy Restaurant Awards',
       detail: 'Best in Pizza — PIZZAWALA.',
+      logoSrc: '/swiggy-logo.webp',
+      logoAlt: 'Swiggy logo',
     },
     {
       id: 'swiggy-green-dot-2024',
       years: '2024',
       title: 'Swiggy Green Dot Veg Awards',
       detail: '#1 Best in Veg Pizza — PIZZAWALA.',
+      logoSrc: '/swiggy-logo.webp',
+      logoAlt: 'Swiggy logo',
     },
     {
       id: 'divya-marathi-2022',
@@ -259,6 +265,7 @@ export const businessConfig: BusinessConfig = {
   ],
 
   legal: {
+    unitName: 'Pizzawala & Bistro coins',
     entityName: 'Hemant Sadashiv Bodkhe',
     copyrightYear: 2026,
     gstNumber: '',
@@ -332,11 +339,6 @@ export const businessConfig: BusinessConfig = {
       name: 'Zomato',
       description: 'Menu, delivery & dining bookings',
       url: 'https://www.zomato.com',
-    },
-    {
-      name: 'District',
-      description: 'Table reservations & dining',
-      url: 'https://www.district.in',
     },
   ],
 

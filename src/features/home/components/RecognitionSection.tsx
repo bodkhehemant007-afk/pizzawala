@@ -37,19 +37,27 @@ export function RecognitionSection() {
               }`}
             >
               <div className="flex items-center justify-between gap-3">
-                <div
-                  className={`flex h-10 w-10 items-center justify-center rounded-full border ${
-                    item.featured
-                      ? 'border-ember/50 bg-ember/15 text-ember'
-                      : 'border-gold/25 bg-obsidian text-gold'
-                  }`}
-                >
-                  {item.featured ? (
-                    <Trophy className="h-4 w-4" aria-hidden="true" />
-                  ) : (
-                    <Award className="h-4 w-4" aria-hidden="true" />
-                  )}
-                </div>
+                {item.logoSrc ? (
+                  <img
+                    src={item.logoSrc}
+                    alt={item.logoAlt || item.title}
+                    className="h-11 w-11 rounded-xl object-cover shadow-sm"
+                  />
+                ) : (
+                  <div
+                    className={`flex h-10 w-10 items-center justify-center rounded-full border ${
+                      item.featured
+                        ? 'border-ember/50 bg-ember/15 text-ember'
+                        : 'border-gold/25 bg-obsidian text-gold'
+                    }`}
+                  >
+                    {item.featured ? (
+                      <Trophy className="h-4 w-4" aria-hidden="true" />
+                    ) : (
+                      <Award className="h-4 w-4" aria-hidden="true" />
+                    )}
+                  </div>
+                )}
                 <span className="rounded-full border border-white/10 bg-black/25 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.14em] text-gold">
                   {item.years}
                 </span>
